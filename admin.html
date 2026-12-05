@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fbf5f2" />
+    <meta name="description" content="Espace d'administration de Moui Parfumerie." />
+    <title>Administration — Moui Parfumerie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section id="dashboard-view" class="dashboard-view">
+        <aside class="dashboard-sidebar">
+          <a class="brand dashboard-brand" href="index.html"><span class="brand-mark">M</span><span>Moui <span class="brand-subtitle">Parfumerie</span></span></a>
+          <span class="sidebar-label">GESTION</span>
+          <nav class="dashboard-nav" id="dashboard-nav" aria-label="Navigation du tableau de bord">
+            <button class="dashboard-link active" data-section="overview"><span>⌂</span> Tableau de bord</button>
+            <button class="dashboard-link" data-section="sales"><span>▦</span> Ventes</button>
+            <button class="dashboard-link" data-section="orders"><span>▤</span> Commandes</button>
+            <button class="dashboard-link" data-section="products"><span>▣</span> Parfums</button>
+            <button class="dashboard-link" data-section="arrivals"><span>◷</span> Arrivages</button>
+            <button class="dashboard-link" data-section="global"><span>▤</span> Feuille globale</button>
+          </nav>
+          <a class="back-to-shop" href="index.html"><span>←</span> Voir la boutique</a>
+          <div class="sidebar-profile"><span class="profile-avatar">MP</span><span><strong>Moui Admin</strong><small>Administratrice</small></span><span class="profile-more">···</span></div>
+        </aside>
+        <div class="dashboard-main">
+          <div class="dashboard-topbar"><div><span class="dashboard-date" id="dashboard-date"></span><h1 id="dashboard-title">Bonjour, Moui Parfumerie <span>✦</span></h1><p id="dashboard-subtitle">Votre univers parfumé, en un coup d'œil.</p></div><div class="dashboard-actions"><button class="button button-light" id="export-csv">↓ <span>Exporter CSV</span></button><button class="button button-blue" id="print-dashboard">Imprimer / PDF</button></div></div>
+          <div class="dashboard-content" id="dashboard-content"></div>
+        </div>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
